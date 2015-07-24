@@ -1,0 +1,1 @@
+There used to be an function in Service Registry which could perform updates on the stored metadata. This function has been removed/disabled.
