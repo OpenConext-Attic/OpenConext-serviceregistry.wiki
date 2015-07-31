@@ -20,7 +20,7 @@
  *    email addresses
  * 2. if no email address ends in @vu.nl take the primary address (at location
  *    [0] (that's why there is this weird for loop going backwards and
-      conditional removal only if there is > 1 address left).
+ *     conditional removal only if there is > 1 address left).
  * 3. make the preferred address also the nameid value ($subjectId)
  *
  * ISSUE: https://jira.surfconext.nl/jira/browse/CONXT-145
