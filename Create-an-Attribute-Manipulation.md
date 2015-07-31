@@ -155,7 +155,7 @@ Other examples:
 1. Click 'Save' (at the bottom of the page)
 1. Check if revision number has been increased, this implies the save was successful.
 
-The syntax of the content must be correct, if not the following error appears: Parse error: syntax error, unexpected $end on line 1
+The syntax of the content must be correct, if not the following error appears: `Parse error: syntax error, unexpected $end on line 1`
 
 ##Set ARP
 
