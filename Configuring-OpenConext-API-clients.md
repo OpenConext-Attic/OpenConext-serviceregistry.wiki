@@ -61,7 +61,7 @@ Create or modify an SP entry, make sure to set the following parameters:
 
 In the screenshot below we have the example where iGoogle is the OAuth consumer. The example below uses a public key. The extra information such as app_title, app_description, etc are showed to a user when he has to provide consent for the data request, so they give the user information about the application that wants to access his data.
 
-
+![](https://raw.githubusercontent.com/OpenConext/OpenConext/master/documentation-images/3-legged-oauth-shindig-provider.png)
 
 #### Using Key/Secret pair
 
