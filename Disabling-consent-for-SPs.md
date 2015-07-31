@@ -1,0 +1,3 @@
+For certain SP's it should not be necessary to provide consent. This can be configured in the ServiceRegistry by adding an attribute to the SP for which you want to disable consent. To disable consent, add the coin:no_consent_required attribute by clicking on the "coin:no_consent_required" box on the Metadata screen, as shown in the screenshot below.
+
+![](https://raw.githubusercontent.com/OpenConext/OpenConext/master/documentation-images/DisableConsent.png)
